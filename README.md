@@ -123,10 +123,10 @@ El ciclo continúa mientras `izq <= der`; si los límites se cruzan, la clave no
 
 ### Desde la terminal
 
-1. Clona el repositorio y entra a la carpeta (o descomprime el `.zip` y entra a `Practicas-Busqueda/`):
+1. Clona el repositorio y entra a la carpeta (o descomprime el `.zip` y entra a `BusquedaSecuencial-Binaria/`):
    ```bash
-   git clone https://github.com/<tu-usuario>/Practicas-Busqueda.git
-   cd Practicas-Busqueda
+   git clone https://github.com/Marco-Pavia/BusquedaSecuencial-Binaria
+   cd BusquedaSecuencial-Binaria
    ```
 2. Compila desde la carpeta raíz del proyecto (la que contiene `src/`):
    ```bash
